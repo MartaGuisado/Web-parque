@@ -1,0 +1,82 @@
+* {
+margin: 0; 
+padding: 0; 
+box-sizing: border-box; 
+} 
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/*Estilo para el encabezado*/
+
+header {
+    background-color: rgb(109, 109, 229);
+    text-align: center;
+    color:white ;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;  
+    padding: 1rem 0; /*rem una unidad de medida adaptable, para que el tamaño de la fuente se adapte según la pantalla en la que se muestre (si es móvil, tablet, ordenador)*/
+}
+
+header h1{
+    margin:0;
+    font-size: 2.5rem;
+}
+
+header p{
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+nav ul li a{
+
+    padding: 10px 15px;
+    margin: 0 5px;
+    border-radius: 5px;
+    color: #6d0636;
+    background-color:#b6d6a9;
+    text-decoration: none;
+}
+
+#sobre-los-parques {
+    border-radius: 10px;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    padding: 20px;
+    margin: 20 px auto;
+    max-width: 1300px;
+
+     /*Estilo descendientes: aplica a todos los párrafos de esta sección*/
+    text-align: justify;
+
+    /*Estilo para las imágenes dentro de la sección*/
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/*Estilo para cada elemento de la lista*/
+
+.lista-parques li{
+
+    background-color: #e9ecef;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+
+}
+
+
+footer{
+
+    text-align: center;
+}
